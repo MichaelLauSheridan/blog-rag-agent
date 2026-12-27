@@ -1,0 +1,4 @@
+google-genai>=2.0
+mcp>=2
+requests
+scikit-learn

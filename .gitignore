@@ -1,0 +1,9 @@
+# Python cache files
+__pycache__/
+
+# Virtual environment
+venv/
+.venv/
+
+# Never upload API keys
+.env
